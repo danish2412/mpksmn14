@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MPK SMPN 14 Bandar Lampung</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a href="#beranda" class="brand">MPK 14</a>
+  <nav>
+    <a href="#tentang">Tentang</a>
+    <a href="#struktur">Pengurus</a>
+    <a href="#event">Event</a>
+    <a href="#disiplin">Disiplin positif</a>
+    <a href="#buku">Buku hitam</a>
+  </nav>
+</header>
+<main>
+  <section id="beranda" class="hero">
+    <h1>Majelis Permusyawaratan Kelas</h1>
+    <p>SMP Negeri 14 Bandar Lampung. Tempat suara setiap kelas didengar, dibahas, lalu diperjuangkan bersama.</p>
+    <a class="tombol" href="#struktur">Kenali pengurus kami</a>
+  </section>
+
+  <section id="tentang">
+    <h2>Apa itu MPK?</h2>
+    <p>MPK adalah organisasi perwakilan siswa yang anggotanya berasal dari tiap kelas. MPK menampung aspirasi siswa, mengawasi kerja OSIS, dan ikut menjaga ketertiban di sekolah.</p>
+    <ul class="tugas">
+      <li><strong>Menampung aspirasi</strong> Saran dan keluhan kelas dibawa ke rapat.</li>
+      <li><strong>Mengawasi OSIS</strong> Memantau program kerja dan menilai laporannya.</li>
+      <li><strong>Menjaga musyawarah</strong> Keputusan diambil bersama, bukan sepihak.</li>
+    </ul>
+  </section>
+
+  <section id="struktur">
+    <h2>Bagan pengurus</h2>
+    <div id="bagan"></div>
+  </section>
+
+  <section id="event">
+    <h2>Event sekolah</h2>
+    <div id="daftar-event"></div>
+  </section>
+
+  <section id="disiplin">
+    <h2>Disiplin positif</h2>
+    <p>Disiplin positif adalah cara membiasakan siswa bertanggung jawab tanpa hukuman fisik atau kata-kata yang merendahkan. Siswa diajak memahami akibat perbuatannya lalu memperbaikinya.</p>
+    <ul class="tugas">
+      <li><strong>Kesepakatan kelas</strong> Aturan dibuat bersama oleh siswa dan wali kelas.</li>
+      <li><strong>Konsekuensi yang masuk akal</strong> Misalnya, yang mengotori kelas ikut membersihkannya.</li>
+      <li><strong>Memperbaiki kesalahan</strong> Siswa diberi kesempatan meminta maaf dan mengganti kerugian.</li>
+      <li><strong>Menghargai usaha</strong> Perubahan baik diakui, sekecil apa pun.</li>
+    </ul>
+  </section>
+
+  <section id="buku">
+    <h2>Buku hitam</h2>
+    <p>Catatan pembinaan siswa. Nama ditulis inisial, dan catatan dihapus setelah pembinaan selesai.</p>
+    <input id="cari" type="search" placeholder="Cari inisial atau kelas" aria-label="Cari inisial atau kelas">
+    <div class="geser">
+      <table>
+        <thead><tr><th>Inisial</th><th>Kelas</th><th>Pelanggaran</th><th>Status</th></tr></thead>
+        <tbody id="isi-buku"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+<footer>MPK SMP Negeri 14 Bandar Lampung</footer>
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
